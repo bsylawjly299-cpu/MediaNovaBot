@@ -19,7 +19,7 @@ def _read_int(name: str, default: int = 0) -> int:
 # Get BOT_TOKEN from @BotFather on Telegram.
 API_ID = _read_int("API_ID")
 API_HASH = os.environ.get("API_HASH", "").strip()
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9087670120:AAGVI0a3wA0GxpZUb1AYc_54qQv-KItJV78").strip()
 
 # Your Telegram user ID (so only you can run admin commands)
 # You can get your ID by messaging @userinfobot on Telegram
