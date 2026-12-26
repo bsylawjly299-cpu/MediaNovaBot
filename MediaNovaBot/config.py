@@ -1,4 +1,8 @@
 import os
+
+
+
+
 from dotenv import load_dotenv
 
 # Load .env file if it exists (for local development)
@@ -22,6 +26,8 @@ API_HASH = os.environ.get("API_HASH", "bac654f150edc6c69e0e30c12d1c296b").strip(
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "9087670120:AAGVI0a3wA0GxpZUb1AYc_54qQv-KItJV78").strip()
 
 # Your Telegram user ID (so only you can run admin commands)
+
+
 # You can get your ID by messaging @userinfobot on Telegram
 ADMIN_ID = _read_int("ADMIN_ID", 6088054087)
 
