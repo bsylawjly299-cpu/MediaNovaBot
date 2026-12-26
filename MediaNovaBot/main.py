@@ -1,3 +1,6 @@
+import os
+from threading import Thread
+from flask import Flask
 import logging
 from config import BOT_TOKEN, missing_required_settings
 from handlers.check_deps import check_and_setup
@@ -43,7 +46,20 @@ def main():
     logger.info("Bot is running! Press Ctrl+C to stop.")
     client.run_until_disconnected()
     return 0
+app = Flask('')
 
+@app.route('/')
+def home():
+    return "Bot is alive!"
+
+def run():
+    port = int(os.environ.get("PORT", 8080))
+    app.run(host='0.0.0.0', port=port)
+
+def keep_alive():
+    t = Thread(target=run)
+    t.start()
 
 if __name__ == "__main__":
+    keep_alive()
     raise SystemExit(main())
